@@ -49,7 +49,9 @@ namespace AuthApi.Controllers
             {
                 Email = registerDto.Email,
                 FullName = registerDto.FullName,
-                UserName = registerDto.Email
+                UserName = registerDto.Email,
+                RefreshToken = string.Empty,
+                RefreshTokenExpiryTime = DateTime.UtcNow.AddDays(-1) 
             };
 
             var result = await _userManager.CreateAsync(user, registerDto.Password);

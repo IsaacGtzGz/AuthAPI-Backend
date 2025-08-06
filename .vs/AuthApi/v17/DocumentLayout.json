@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\del_o\\Desktop\\Proyec_auth\\AuthApi\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{96400299-0A77-444A-90F6-3AFD3F8B7AB5}|AuthApi\\AuthApi.csproj|c:\\users\\del_o\\desktop\\proyec_auth\\authapi\\authapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{96400299-0A77-444A-90F6-3AFD3F8B7AB5}|AuthApi\\AuthApi.csproj|solutionrelative:authapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{96400299-0A77-444A-90F6-3AFD3F8B7AB5}|AuthApi\\AuthApi.csproj|c:\\users\\del_o\\desktop\\proyec_auth\\authapi\\authapi\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{96400299-0A77-444A-90F6-3AFD3F8B7AB5}|AuthApi\\AuthApi.csproj|solutionrelative:authapi\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96400299-0A77-444A-90F6-3AFD3F8B7AB5}|AuthApi\\AuthApi.csproj|c:\\users\\del_o\\desktop\\proyec_auth\\authapi\\authapi\\dtos\\roleassigndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{96400299-0A77-444A-90F6-3AFD3F8B7AB5}|AuthApi\\AuthApi.csproj|solutionrelative:authapi\\dtos\\roleassigndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{96400299-0A77-444A-90F6-3AFD3F8B7AB5}|AuthApi\\AuthApi.csproj|c:\\users\\del_o\\desktop\\proyec_auth\\authapi\\authapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{96400299-0A77-444A-90F6-3AFD3F8B7AB5}|AuthApi\\AuthApi.csproj|solutionrelative:authapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{96400299-0A77-444A-90F6-3AFD3F8B7AB5}|AuthApi\\AuthApi.csproj|c:\\users\\del_o\\desktop\\proyec_auth\\authapi\\authapi\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -45,10 +49,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{96400299-0A77-444A-90F6-3AFD3F8B7AB5}|AuthApi\\AuthApi.csproj|c:\\users\\del_o\\desktop\\proyec_auth\\authapi\\authapi\\dtos\\tokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{96400299-0A77-444A-90F6-3AFD3F8B7AB5}|AuthApi\\AuthApi.csproj|solutionrelative:authapi\\dtos\\tokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{96400299-0A77-444A-90F6-3AFD3F8B7AB5}|AuthApi\\AuthApi.csproj|c:\\users\\del_o\\desktop\\proyec_auth\\authapi\\authapi\\dtos\\roleassigndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{96400299-0A77-444A-90F6-3AFD3F8B7AB5}|AuthApi\\AuthApi.csproj|solutionrelative:authapi\\dtos\\roleassigndto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{96400299-0A77-444A-90F6-3AFD3F8B7AB5}|AuthApi\\AuthApi.csproj|c:\\users\\del_o\\desktop\\proyec_auth\\authapi\\authapi\\dtos\\roleresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -126,32 +126,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "AccountController.cs",
-              "DocumentMoniker": "C:\\Users\\del_o\\Desktop\\Proyec_auth\\AuthApi\\AuthApi\\Controllers\\AccountController.cs",
-              "RelativeDocumentMoniker": "AuthApi\\Controllers\\AccountController.cs",
-              "ToolTip": "C:\\Users\\del_o\\Desktop\\Proyec_auth\\AuthApi\\AuthApi\\Controllers\\AccountController.cs",
-              "RelativeToolTip": "AuthApi\\Controllers\\AccountController.cs",
-              "ViewState": "AgIAAMsAAAAAAAAAAAAUwOQAAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-12T14:27:56.233Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\del_o\\Desktop\\Proyec_auth\\AuthApi\\AuthApi\\Data\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "AuthApi\\Data\\AppDbContext.cs",
-              "ToolTip": "C:\\Users\\del_o\\Desktop\\Proyec_auth\\AuthApi\\AuthApi\\Data\\AppDbContext.cs",
-              "RelativeToolTip": "AuthApi\\Data\\AppDbContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-11T02:15:20.649Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
               "Title": "ForgotPasswordDto.cs",
               "DocumentMoniker": "C:\\Users\\del_o\\Desktop\\Proyec_auth\\AuthApi\\AuthApi\\Dtos\\ForgotPasswordDto.cs",
               "RelativeDocumentMoniker": "AuthApi\\Dtos\\ForgotPasswordDto.cs",
@@ -175,7 +150,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "AuthApi.http",
               "DocumentMoniker": "C:\\Users\\del_o\\Desktop\\Proyec_auth\\AuthApi\\AuthApi\\AuthApi.http",
               "RelativeDocumentMoniker": "AuthApi\\AuthApi.http",
@@ -183,12 +158,11 @@
               "RelativeToolTip": "AuthApi\\AuthApi.http",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
-              "WhenOpened": "2025-08-03T04:58:38.007Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-08-03T04:58:38.007Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "RolesController.cs",
               "DocumentMoniker": "C:\\Users\\del_o\\Desktop\\Proyec_auth\\AuthApi\\AuthApi\\Controllers\\RolesController.cs",
               "RelativeDocumentMoniker": "AuthApi\\Controllers\\RolesController.cs",
@@ -196,12 +170,11 @@
               "RelativeToolTip": "AuthApi\\Controllers\\RolesController.cs",
               "ViewState": "AgIAADEAAAAAAAAAAAAowEAAAAARAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-12T15:12:42.569Z",
-              "EditorCaption": ""
+              "WhenOpened": "2025-07-12T15:12:42.569Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\del_o\\Desktop\\Proyec_auth\\AuthApi\\AuthApi\\appsettings.json",
               "RelativeDocumentMoniker": "AuthApi\\appsettings.json",
@@ -214,7 +187,45 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 1,
+              "Title": "RoleAssignDto.cs",
+              "DocumentMoniker": "C:\\Users\\del_o\\Desktop\\Proyec_auth\\AuthApi\\AuthApi\\Dtos\\RoleAssignDto.cs",
+              "RelativeDocumentMoniker": "AuthApi\\Dtos\\RoleAssignDto.cs",
+              "ToolTip": "C:\\Users\\del_o\\Desktop\\Proyec_auth\\AuthApi\\AuthApi\\Dtos\\RoleAssignDto.cs",
+              "RelativeToolTip": "AuthApi\\Dtos\\RoleAssignDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T15:22:13.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\del_o\\Desktop\\Proyec_auth\\AuthApi\\AuthApi\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "AuthApi\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\del_o\\Desktop\\Proyec_auth\\AuthApi\\AuthApi\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "AuthApi\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAewDYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-12T14:27:56.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\del_o\\Desktop\\Proyec_auth\\AuthApi\\AuthApi\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "AuthApi\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\del_o\\Desktop\\Proyec_auth\\AuthApi\\AuthApi\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "AuthApi\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-11T02:15:20.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "AppUser.cs",
               "DocumentMoniker": "C:\\Users\\del_o\\Desktop\\Proyec_auth\\AuthApi\\AuthApi\\Models\\AppUser.cs",
               "RelativeDocumentMoniker": "AuthApi\\Models\\AppUser.cs",
@@ -226,7 +237,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "ResetPasswordDto.cs",
               "DocumentMoniker": "C:\\Users\\del_o\\Desktop\\Proyec_auth\\AuthApi\\AuthApi\\Dtos\\ResetPasswordDto.cs",
               "RelativeDocumentMoniker": "AuthApi\\Dtos\\ResetPasswordDto.cs",
@@ -238,19 +249,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "RoleAssignDto.cs",
-              "DocumentMoniker": "C:\\Users\\del_o\\Desktop\\Proyec_auth\\AuthApi\\AuthApi\\Dtos\\RoleAssignDto.cs",
-              "RelativeDocumentMoniker": "AuthApi\\Dtos\\RoleAssignDto.cs",
-              "ToolTip": "C:\\Users\\del_o\\Desktop\\Proyec_auth\\AuthApi\\AuthApi\\Dtos\\RoleAssignDto.cs",
-              "RelativeToolTip": "AuthApi\\Dtos\\RoleAssignDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-07-12T15:22:13.182Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\del_o\\Desktop\\Proyec_auth\\AuthApi\\AuthApi\\Program.cs",
               "RelativeDocumentMoniker": "AuthApi\\Program.cs",
@@ -262,7 +261,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "TokenDto.cs",
               "DocumentMoniker": "C:\\Users\\del_o\\Desktop\\Proyec_auth\\AuthApi\\AuthApi\\Dtos\\TokenDto.cs",
               "RelativeDocumentMoniker": "AuthApi\\Dtos\\TokenDto.cs",
@@ -274,7 +273,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "LoginDto.cs",
               "DocumentMoniker": "C:\\Users\\del_o\\Desktop\\Proyec_auth\\AuthApi\\AuthApi\\Dtos\\LoginDto.cs",
               "RelativeDocumentMoniker": "AuthApi\\Dtos\\LoginDto.cs",
